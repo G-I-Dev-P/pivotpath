@@ -1,0 +1,13 @@
+{
+  "name": "pivotpath",
+  "version": "1.0.0",
+  "description": "PivotPath — AI-Powered Career Transition Coach",
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "cd server && node index.js",
+    "postinstall": "cd server && npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
